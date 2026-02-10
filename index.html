@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLAB 4 Technologies</title>
+	<link rel="icon" type="image/x-icon" href="images\logo.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css\style.css">
+   
+</head>
+<body class="modern-gradient">
+    <nav class="fixed top-0 left-0 w-full z-[100] border-b border-white/10 header_bg">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between ">
+            <div class="flex items-center space-x-2 img-top-pad" >
+                <!--<div class="w-8 h-8 bg-indigo-600 rounded flex items-center justify-center font-bold text-white">C4</div>
+				<span class="text-xl font-black text-white tracking-tighter uppercase">COLAB 4 Technologies</span> -->
+				<a href="index.html">
+					<img href="index.html" src="images\logo_colab.png" alt="Company Logo" class="logo-img img-align">  
+				</a>
+            </div>
+
+            <div class="hidden lg:flex space-x-8 text-[10px] font-bold uppercase tracking-[0.2em] text-menu">
+                <a href="#about" class="transition">Philosophy</a>
+                <a href="#services" class="transition">Services</a>
+                <a href="#hosting" class="transition">Operations</a>
+				<a href="product.html" class="transition">Products</a>
+                <a href="#contact" class="transition">Contact Us</a>
+            </div>
+
+            <button id="menu-btn" class="lg:hidden text-white outline-none">                
+				<div id="menu-svg" class="menu_icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="background-image: url(images/menu.png);"></div>
+            </button>
+        </div>
+
+        <div id="mobile-nav-box" class="lg:hidden w-full menu-mobile border-b border-white/10">
+            <div class="flex flex-col p-8 space-y-6 text-center font-bold uppercase tracking-widest text-xs">
+                <a href="#about" class="m-link text-theme-blu">Philosophy</a>
+                <a href="#services" class="m-link text-theme-blu">Services</a>
+                <a href="#hosting" class="m-link text-theme-blu">Operations</a>
+				<a href="product.html" class="m-link text-theme-blu">Products</a>
+                <a href="#contact" class="m-link text-theme-blu">Hire Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="slider-wrapper ">
+        <div class="slide active bg-1">
+			<div class="slide-image-bg" style="background-image: url(images/slide1.png);"></div>
+			<div class="glass-box">
+			<div class="mb-6 inline-block p-4 bg-indigo-500/20 rounded-full">
+				<svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+				  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+				</svg>
+			</div>
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-6">Collaborate.</h1>
+            <p class="text-base md:text-xl text-slate-400 max-w-xl mx-auto leading-relaxed">
+                We work as a direct extension of your team, ensuring every line of code aligns with your business objectives.
+            </p>
+			</div>
+        </div>
+        <div class="slide bg-2">
+			<div class="slide-image-bg" style="background-image: url(images/slide2.png);"></div>
+			<div class="glass-box">
+			<div class="mb-6 inline-block p-4 bg-emerald-500/20 rounded-full">
+				<svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+				  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+				</svg>
+				</div>
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-6">Innovate.</h1>
+            <p class="text-base md:text-xl text-slate-400 max-w-xl mx-auto leading-relaxed">
+                Building proprietary solutions that solve real-world problems and create seamless customer experiences.
+            </p>
+			</div>
+        </div>
+        <div class="slide bg-3">
+			<div class="slide-image-bg" style="background-image: url(images/slide3.png);"></div>
+			<div class="glass-box">
+			<div class="mb-6 inline-block p-4 bg-orange-500/20 rounded-full">
+				<svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+				  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+				</svg>
+				</div>
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-6">Execute.</h1>
+            <p class="text-base md:text-xl text-slate-400 max-w-xl mx-auto leading-relaxed">
+                Precision engineering and rapid deployment to turn your digital strategy into a high-performance reality.
+            </p>
+			</div>
+        </div>
+        
+        <div class="absolute bottom-10 w-full flex justify-center space-x-3 z-20">
+            <div class="dot w-12 h-1 bg-white"></div>
+            <div class="dot w-12 h-1 bg-white/20"></div>
+            <div class="dot w-12 h-1 bg-white/20"></div>
+        </div>
+    </div>
+
+    <section id="about" class="py-24  mx-auto px-6 modern-gradient">
+		<div class="max-w-7xl mx-auto px-6">
+		<div class="grid lg:grid-cols-2 gap-20 items-center">
+		<div>
+			<h2 class="text-theme-blu font-bold tracking-widest uppercase text-4xl mb-4">Our Philosophy </h2>
+			<h3 class="md:text-3xl text-main mb-8 tracking-tight">We don’t just write code.</br>We engineer impact.</h3>
+			<p class="text-lg text-sub mb-8 leading-relaxed">
+				<b><I>COLAB 4 Technologies</I></b> was founded on the belief that technology should be a bridge, not a barrier. We operate with the agility of a small team and the precision of an enterprise partner. 
+				</br> </br>
+				We don't work *for* you, we work *with* you. Our outsourcing and service models are built on deep integration with your goals.
+			</p>
+			
+			<!-- <div class="space-y-8">
+				<div class="flex gap-4">
+					<div class="text-indigo-500 font-bold text-xl">01</div>
+					<div>
+						<h4 class="text-white font-bold text-lg">Collaborate</h4>
+						<p class="text-slate-400 text-sm">We don't work *for* you, we work *with* you. Our outsourcing and service models are built on deep integration with your goals.</p>
+					</div>
+				</div>
+				<div class="flex gap-4">
+					<div class="text-emerald-500 font-bold text-xl">02</div>
+					<div>
+						<h4 class="text-white font-bold text-lg">Innovate</h4>
+						<p class="text-slate-400 text-sm">Through our proprietary software, we solve real-world customer pain points with creative, scalable solutions.</p>
+					</div>
+				</div>
+				<div class="flex gap-4">
+					<div class="text-orange-500 font-bold text-xl">03</div>
+					<div>
+						<h4 class="text-white font-bold text-lg">Execute</h4>
+						<p class="text-slate-400 text-sm">Strategy is nothing without delivery. We ensure your websites are fast, your SEO is winning, and your hosting is rock-solid.</p>
+					</div>
+				</div>
+			</div> -->
+		</div>
+		<div class="relative glass p-10 rounded-[3rem] overflow-hidden">
+			<div class="absolute top-0 right-0 p-4 opacity-10 text-9xl font-black italic">C4</div>
+			<p class="text-2xl text-sub font-light italic leading-relaxed">
+				"At COLAB 4 Tech, we don't just deliver projects; we build ecosystems that empower customers to live and work better."
+			</p>
+			<div class="mt-8 flex items-center space-x-4">
+				<div class="w-10 h-10">
+					<img src="images\logo.png" alt="C4" class="logo-img img-align">  
+				</div>
+				<div>
+					<p class="text-theme-blu font-bold">The Founders</p>
+					<!-- <p class="text-xs text-menu uppercase font-bold">COLAB 4 Technologies</p> -->
+				</div>
+			</div>
+		</div>
+	</div>
+	</div>
+    </section>
+
+    <section id="services" class="py-24 border-y border-white/5 px-6 modern-gradient">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-3xl font-bold text-theme-blu">What We Do</h2>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="p-8 rounded-3xl bg-[#050810] border border-white/5">
+                <h4 class="text-indigo-400 font-bold mb-4 uppercase text-xs tracking-widest">Development</h4>
+                <h5 class="text-white font-bold text-xl mb-3">Custom SaaS</h5>
+                <i><p class="text-sm text-tile-content">Robust software products designed to scale with your user base.</p></i>
+            </div>
+            <div class="p-8 rounded-3xl bg-[#050810] border border-white/5">
+                <h4 class="text-emerald-400 font-bold mb-4 uppercase text-xs tracking-widest">Infrastructure</h4>
+                <h5 class="text-white font-bold text-xl mb-3">Web & Hosting</h5>
+                 <i><p class="text-sm text-tile-content">Managed hosting solutions with a focus on 100% uptime.</p></i>
+            </div>
+            <div class="p-8 rounded-3xl bg-[#050810] border border-white/5">
+                <h4 class="text-orange-400 font-bold mb-4 uppercase text-xs tracking-widest">Growth</h4>
+                <h5 class="text-white font-bold text-xl mb-3">Digital SEO</h5>
+                 <i><p class="text-sm text-tile-content">Visibility strategies that put your brand in front of the right eyes.</p></i>
+            </div>
+            <div class="p-8 rounded-3xl bg-[#050810] border border-white/5">
+                <h4 class="text-blue-400 font-bold mb-4 uppercase text-xs tracking-widest">Talent</h4>
+                <h5 class="text-white font-bold text-xl mb-3">Outsourcing</h5>
+                 <i><p class="text-sm text-tile-content">Direct access to our pool of pre-vetted resources.</p></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="hosting" class="py-24 px-6 modern-gradient">
+		<div class="max-w-7xl mx-auto px-6">
+	   <div class="glass p-10 md:p-16 rounded-[3rem] border-indigo-500/20 flex flex-col md:flex-row gap-12 items-center">
+            <div class="flex-1">
+                <h2 class="text-3xl font-bold text-main mb-6">Zero-Stress Operations</h2>
+                <p class="text-sub mb-8 leading-relaxed">We handle the technical debt, server patches, and SSL renewals. Your only job is to grow your business.</p>
+                <div class="flex flex-wrap gap-4">
+                    <span class="px-4 py-2 bg-white/5 rounded-full text-xs font-bold text-theme-blu border border-emerald-500/20 italic">Managed Ops</span>
+                    <span class="px-4 py-2 bg-white/5 rounded-full text-xs font-bold text-theme-blu border border-indigo-500/20 italic">24/7 Monitoring</span>
+                </div>
+            </div>
+            <div class="w-full md:w-64 text-center">
+                <div class="text-5xl font-black text-highlight mb-2">98.9%</div> 
+                <div class="text-[10px] uppercase font-bold text-sub tracking-widest">Service Uptime</div>
+            </div>
+        </div>
+		</div>
+    </section>
+	
+<section class="client-grid-section py-24 modern-gradient">
+    <div class="inner-container">
+        <h4 class="text-3xl font-bold text-theme-blu mb-16">Our Clients</h4>
+        
+        <div class="logo-display">
+            <div class="client-box">
+                <img src="images\clients\rivertern.png" alt="Rivertern" class="client-logo">
+            </div>
+            
+            <div class="client-box">
+                <img src="images\clients\triptoadventures.png" alt="Trip to Adventures" class="client-logo">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section id="contact" class="py-24 modern-gradient px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-black text-theme-blu mb-6 tracking-tighter">Let’s build something extraordinary.</h2>
+            <p class="text-sub mb-12">Ready to collaborate? Send us a brief and our team will be in touch.</p>
+            <div class="glass p-8 md:p-12 rounded-[2.5rem] border-white/10 text-left">
+                <form class="grid md:grid-cols-2 gap-6">
+                    <div class="flex flex-col space-y-2">
+                        <label class="text-[10px] font-bold text-sub uppercase tracking-widest ml-2 ">Full Name</label>
+                        <input type="text" class="border p-4 rounded-2xl text-sub outline-none focus:border-indigo-500 text-border">
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                        <label class="text-[10px] font-bold text-sub uppercase tracking-widest ml-2">Email Address</label>
+                        <input type="email" class="text-border p-4 rounded-2xl text-sub outline-none focus:border-indigo-500">
+                    </div>
+                    <div class="md:col-span-2 flex flex-col space-y-2">
+                        <label class="text-[10px] font-bold text-sub uppercase tracking-widest ml-2">Project Type</label>
+                        <select class=" p-4 rounded-2xl text-sub outline-none focus:border-indigo-500 text-border">
+                            <option>Software Development</option>
+                            <option>Outsourcing Talent</option>
+                            <option>Managed Hosting</option>
+                        </select>
+                    </div>
+                    <button class="md:col-span-2 text-button font-bold py-5 rounded-2xl hover:text-button-hover transition shadow-xl shadow-indigo-600/20 active:scale-95">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center text-[10px] text-slate-600 font-black uppercase tracking-[0.4em]">
+        COLAB 4 Technologies © 2026
+    </footer>
+
+    <script>
+        // 1. Mobile Menu Logic (Robust)
+        const btn = document.getElementById('menu-btn');
+        const box = document.getElementById('mobile-nav-box');
+        const links = document.querySelectorAll('.m-link');
+        const svg = document.getElementById('menu-svg');
+
+        btn.addEventListener('click', () => {
+            box.classList.toggle('show');
+            if(box.classList.contains('show')) {
+                svg.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />';
+            } else {
+                svg.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />';
+            }
+        });
+
+        links.forEach(l => l.addEventListener('click', () => {
+            box.classList.remove('show');
+            svg.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />';
+        }));
+
+        // 2. Centered Slider Logic
+        let idx = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function updateSlide(n) {
+            slides.forEach((s, i) => {
+                s.classList.remove('active');
+                dots[i].style.backgroundColor = 'rgba(255,255,255,0.2)';
+            });
+            slides[n].classList.add('active');
+            dots[n].style.backgroundColor = '#ffffff';
+        }
+
+        setInterval(() => {
+            idx = (idx + 1) % slides.length;
+            updateSlide(idx);
+        }, 5000);
+    </script>
+</body>
+</html>
